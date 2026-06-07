@@ -1,0 +1,88 @@
+/* ====== Umum ====== */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+
+/* ====== Header ====== */
+header {
+    background-color: #0d47a1; /* biru tua elegan */
+    color: white;
+    padding: 20px;
+}
+
+header h2 {
+    font-weight: bold;
+    margin: 0;
+}
+
+header p {
+    margin: 0;
+    font-style: italic;
+}
+
+/* ====== Navigasi ====== */
+.nav .nav-link {
+    color: white;
+    margin-right: 15px;
+    font-weight: 500;
+}
+
+.nav .nav-link:hover {
+    color: #ffeb3b;
+    text-decoration: underline;
+}
+
+/* ====== Card Artikel ====== */
+.card {
+    border: none;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.card-title {
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #555;
+}
+
+/* ====== Tombol ====== */
+.btn-success {
+    background-color: #2e7d32;
+    border-color: #2e7d32;
+}
+
+.btn-success:hover {
+    background-color: #1b5e20;
+    border-color: #1b5e20;
+}
+
+/* ====== Sidebar Kategori ====== */
+.list-group-item a {
+    text-decoration: none;
+    color: #0d47a1;
+    font-weight: 500;
+}
+
+.list-group-item a:hover {
+    color: #f9a825;
+}
+
+/* ====== Footer ====== */
+footer {
+    background-color: #212529;
+    color: #fff;
+    font-size: 0.9rem;
+    padding: 10px;
+    text-align: center;
+}
