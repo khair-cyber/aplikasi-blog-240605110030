@@ -45,7 +45,7 @@ Fitur utama:
    php artisan serve
 
 Tautan Video Demonstrasi
+
 YouTube: Demo CMS Blog (...)
 
-Lisensi
 Proyek ini dibuat untuk tujuan akademik (UAS). Bebas digunakan dan dimodifikasi.
