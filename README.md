@@ -46,6 +46,6 @@ Fitur utama:
 
 Tautan Video Demonstrasi
 
-YouTube: Sistem Manajemen Blog-240605110030 (https://youtu.be/NIulQWS6LyU?si=glW12aL5DPUE1kbU)
+YouTube: Sistem Manajemen Blog-240605110030 (https://youtu.be/NIulQWS6LyU?si=M8x0VsI-pIfuIf4e)
 
 Proyek ini dibuat untuk tujuan akademik (UAS). Bebas digunakan dan dimodifikasi.
