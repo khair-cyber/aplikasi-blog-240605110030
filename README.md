@@ -46,6 +46,6 @@ Fitur utama:
 
 Tautan Video Demonstrasi
 
-YouTube: Demo CMS Blog (...)
+YouTube: Sistem Manajemen Blog-240605110030 (https://youtu.be/NIulQWS6LyU?si=glW12aL5DPUE1kbU)
 
 Proyek ini dibuat untuk tujuan akademik (UAS). Bebas digunakan dan dimodifikasi.
